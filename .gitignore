@@ -1,0 +1,4 @@
+serverSide
+clientSide
+*.o
+*.out
